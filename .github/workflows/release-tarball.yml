@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6.0.2
+      - uses: actions/checkout@v6.1.0
 
       # No setup-node and no pnpm/action-setup -- both would trip zizmor's
       # cache-poisoning rule because any GitHub-official setup action is
